@@ -33,7 +33,7 @@ steps:
     waitFor: ['build-image']
 
   # Step 4: Deploy to Cloud Run
-  - name: 'gcr.io/cloud-builders/gcloud@sha256:8a992f0e2c49a364e866718881c9f4d687e733a15c10103d634a167909ca00ca'
+  - name: 'gcr.io/cloud-builders/gcloud@sha256:f76f9f9256becf5dded96f3cd48cc1f8e39ee553d306a2d2955af9448af47861'
     args:
       - 'run'
       - 'deploy'
