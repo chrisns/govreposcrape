@@ -67,7 +67,7 @@ steps:
     waitFor: ['push-image']
 
   # Step 5: Verify health endpoint
-  - name: 'gcr.io/cloud-builders/curl@sha256:7d589778086e3cbb6f7376010c1413de57eb02766f7bd0317d2aeecaf152746f'
+  - name: 'gcr.io/cloud-builders/curl@sha256:62468c05ce716d6a03250f5078f595b6c40462744ac573c3aa88440d34aad8fb'
     args:
       - '--fail'
       - '--silent'
