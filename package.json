@@ -34,12 +34,12 @@
 		"husky": "^9.1.7",
 		"lint-staged": "^17.3.0",
 		"prettier": "^3.9.10",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typescript": "^7.0.0",
 		"vitest": "~5.1.0"
 	},
 	"dependencies": {
-		"@anthropic-ai/claude-code": "^2.1.314",
-		"@modelcontextprotocol/sdk": "^1.32.2"
+		"@anthropic-ai/claude-code": "^2.1.352",
+		"@modelcontextprotocol/sdk": "^1.32.3"
 	}
 }
